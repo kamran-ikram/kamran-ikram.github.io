@@ -285,3 +285,6 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:1rem;justify-content:space-between}
 
 /* photo inside a timeline entry */
 .tl-photo{max-width:440px;margin-top:.75rem}
+
+.nowrap{white-space:nowrap}
+@media (max-width:600px){footer .nowrap{display:block;margin-top:.25rem}footer .sep{display:none}}
