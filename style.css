@@ -282,3 +282,6 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:1rem;justify-content:space-between}
   .bar .wrap{flex-wrap:wrap;padding-block:.6rem;gap:.4rem 1.25rem}
   .bar nav{flex-wrap:wrap;gap:.15rem 1.1rem;max-width:100%}
 }
+
+/* photo inside a timeline entry */
+.tl-photo{max-width:440px;margin-top:.75rem}
