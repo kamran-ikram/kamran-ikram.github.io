@@ -1,24 +1,23 @@
-# Mohammad Kamran Ikram – personal website
+# Mohammad Kamran Ikram: personal website
 
-Five pages that share one style file:
+Live at https://kamran-ikram.github.io
 
-- `index.html` – Home
-- `research.html` – Research
-- `publications.html` – Publications
-- `experience.html` – Experience
-- `teaching.html` – Teaching and service
-- `style.css` – colours, fonts and layout for every page
+| File | What it is |
+| --- | --- |
+| `index.html` | Home, with the interactive street |
+| `research.html` | Research topics, each with something to try |
+| `publications.html` | Papers, with search and filters |
+| `experience.html` | Work, education and training |
+| `teaching.html` | Courses, PhD guide, talks, awards and service |
+| `style.css` | Colours, type and layout for every page |
+| `street.js` | The street model on the home page |
+| `figures.js` | The four figures on the Research page |
+| `pubs.js`, `publications.bib` | Search, filters and citations |
+| `site.js` | Small things shared by every page |
 
-## Still to add
+## Common changes
 
-- `Mohammad-Kamran-Ikram-CV.pdf` – public CV behind the Download CV button
-- Your Google Scholar and LinkedIn links (search the pages for `TODO`)
-
-## Put it online with GitHub Pages
-
-1. Create a repository named `yourusername.github.io`.
-2. Upload every file in this folder.
-3. Open Settings, then Pages. Under "Branch", choose `main` and save.
-4. After a few minutes the site is live at `https://yourusername.github.io`.
-
-To change something later, edit the file on GitHub and save. The site updates on its own.
+- **Add news:** in `index.html`, find `Add new items at the top`. Copy one `<li>` line and edit it. Keep four, and move the oldest into "Older news".
+- **Add a paper:** in `publications.html`, copy one `<li data-kind=...>` block under the right year. Add its citation to `publications.bib` and use the same name in `data-cite`.
+- **Replace the CV:** upload a new `Mohammad-Kamran-Ikram-CV.pdf` with exactly the same name.
+- **After changing `style.css` or a `.js` file:** raise the number after `?v=` in every page, so browsers fetch the new one.
