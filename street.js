@@ -200,8 +200,8 @@
     ['y1', 'y2'].forEach(function (k) { g.line.setAttribute(k, Y(LIMIT)); });
     g.line.setAttribute('x1', 0); g.line.setAttribute('x2', W);
     var pad = Math.max(16, (W - RW) / 2), narrow = W < 700;
-    g.lineText.textContent = narrow ? '50 kW limit' : 'Transformer limit, 50 kW';
-    g.lineText.setAttribute('x', narrow ? W - 16 : pad); g.lineText.setAttribute('text-anchor', narrow ? 'end' : 'start'); g.lineText.setAttribute('y', Y(LIMIT) - 9);
+    g.lineText.textContent = W < 500 ? '50 kW' : W < 960 ? '50 kW limit' : 'Transformer limit, 50 kW';
+    g.lineText.setAttribute('x', W < 500 ? 6 : pad); g.lineText.setAttribute('y', Y(LIMIT) - 9);
     g.homeAt = narrow ? 37 : 34; g.homeText.setAttribute('x', X(g.homeAt)); g.homeText.setAttribute('text-anchor', 'middle');
     g.phl.setAttribute('y2', H);
     g.stars.textContent = '';
@@ -220,8 +220,8 @@
     g.hot.setAttribute('d', area(ZERO, top));
     g.homeText.setAttribute('y', Y(Math.min(9, f.home[g.homeAt] / 2)) + 5);
     // name the cars where there is room: under the limit in the evening, or in the night valley
-    var at = goal.mode ? 58 : 25, low = f.home[at], high = Math.min(low + f.car[at], LIMIT);
-    g.lentText.style.opacity = W > 900 && f.back[33] / YMAX * H > 20 ? 1 : 0;
+    var at = goal.mode ? 58 : W < 500 ? 24 : 25, low = f.home[at], high = Math.min(low + f.car[at], LIMIT);
+    g.lentText.style.opacity = W > 700 && f.back[33] / YMAX * H > 20 ? 1 : 0;
     g.lentText.setAttribute('x', X(33.2)); g.lentText.setAttribute('y', Y(f.home[33] + f.back[33] / 2) + 5);
     g.carText.style.opacity = (high - low) / YMAX * H > 22 ? 1 : 0;
     g.carText.textContent = 'Cars';
